@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="我以为是我在教他，后来才发现，好多道理是那个四岁的小家伙反教给我的。">
+  <meta property="og:title" content="四岁小孩教我的三件事 · 青年大叔 Uncle Young">
+  <meta property="og:description" content="我以为是我在教他，后来才发现，好多道理是那个四岁的小家伙反教给我的。">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#2e405b">
+  <title>四岁小孩教我的三件事 · 青年大叔 Uncle Young</title>
+  <link rel="stylesheet" href="/uncle-young/assets/css/style.css">
+  <link rel="alternate" type="application/rss+xml" title="青年大叔 Uncle Young" href="/uncle-young/feed.xml">
+  <script>
+    (function(){try{var t=localStorage.getItem('uy-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+  <button class="icon-btn sidebar-trigger" id="sidebar-trigger" type="button" aria-label="打开菜单"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <span class="topbar-title">Uncle Young</span>
+  <div class="top-actions">
+    <button class="icon-btn" id="search-trigger" type="button" aria-label="搜索"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换主题"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+  </div>
+  <div class="search-box" id="search-box">
+    <span class="search-ico"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+    <input id="search-input" type="text" placeholder="搜索文章标题、摘要、标签…" autocomplete="off" aria-label="搜索文章">
+    <button id="search-cancel" class="icon-btn" type="button" aria-label="关闭搜索"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+</header>
+<div class="search-results" id="search-results" hidden>
+  <div class="search-results-inner" id="search-results-inner"></div>
+</div>
+<div class="sidebar-overlay" id="sidebar-overlay"></div>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+  <div class="sidebar-inner">
+    <a class="brand" href="/uncle-young/">
+      <span class="brand-mono">UY</span>
+      <span class="brand-text"><strong>Uncle Young</strong><em>读点书，带点娃，掰扯点日子。</em></span>
+    </a>
+    <nav class="nav" aria-label="主导航"><a class="nav-item active" href="/uncle-young/"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></svg><span>文章</span></a><a class="nav-item" href="/uncle-young/archives/"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="4" rx="1"/><path d="M5 8v12h14V8"/><path d="M10 12h4"/></svg><span>归档</span></a><a class="nav-item" href="/uncle-young/categories/"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span>分类</span></a><a class="nav-item" href="/uncle-young/tags/"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 12 22l-9-9V4h9Z"/><circle cx="7.5" cy="7.5" r="1.3"/></svg><span>标签</span></a><a class="nav-item" href="/uncle-young/about/"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span>关于</span></a><a class="nav-item" href="/uncle-young/friends/"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 .5l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7-.5l-3 3a5 5 0 0 0 7 7l1.5-1.5"/></svg><span>朋友</span></a></nav>
+    <div class="sidebar-foot">
+      <div class="social"><a class="social-item" href="https://github.com/erdmanncho" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.5 1.4-4.5-2.5-6-3M15 22v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.1-1.5 6.1-6.6A5.2 5.2 0 0 0 18.8 4 4.9 4.9 0 0 0 18.7.5S17.6.1 15 1.9a13 13 0 0 0-7 0C5.4.1 4.3.5 4.3.5A4.9 4.9 0 0 0 4.2 4 5.2 5.2 0 0 0 2.8 8.9c0 5 3 6.3 6 6.6A3.4 3.4 0 0 0 8 18.2V22"/></svg></a><a class="social-item" href="mailto:erdmanncho@gmail.com" aria-label="邮箱" title="邮箱"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a><a class="social-item" href="/uncle-young/feed.xml" aria-label="RSS" title="RSS"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12a7 7 0 0 1 7 7"/><path d="M5 5a14 14 0 0 1 14 14"/><circle cx="5" cy="19" r="1.4"/></svg></a></div>
+      <p class="copy">© 2026 青年大叔</p>
+    </div>
+  </div>
+</aside>
+    <main class="main" id="main">
+      <div class="main-col"><div class="post-header">
+        <h1 class="post-title">四岁小孩教我的三件事</h1>
+        <div class="post-meta">
+    <span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>2026-12-08</span>
+    <span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>约 2 分钟</span>
+    <span><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>育儿</span>
+  </div><div class="post-tags"><a href="/uncle-young/tags/%E5%B8%A6%E5%A8%83/">#带娃</a><a href="/uncle-young/tags/%E6%88%90%E9%95%BF/">#成长</a><a href="/uncle-young/tags/%E6%97%A5%E5%B8%B8/">#日常</a></div>
+      </div>
+      <nav class="toc"><div class="toc-title">目录</div><div class="toc-list"><a class="lvl-2" href="#第一件慢下来真的能到">第一件：慢下来，真的能到</a><a class="lvl-2" href="#第二件开心不需要理由">第二件：开心不需要理由</a><a class="lvl-2" href="#第三件说对不起不丢人">第三件：说"对不起"不丢人</a><a class="lvl-2" href="#结尾">结尾</a></div></nav>
+      <article class="article"><p>我一直以为，当爹的使命就是&quot;教&quot;。教他认字，教他骑车，教他这个世界的规矩。</p>
+<p>直到有一天，我被一个四岁的小孩上了一课。</p>
+<h2 id="第一件慢下来真的能到">第一件：慢下来，真的能到</h2>
+<p>周末带他去公园骑车。我盯着他，嘴里喊着&quot;快点快点&quot;，他偏偏停下来看蚂蚁。</p>
+<p>我急得不行，他蹲在那儿看得出神。后来我干脆不催了，坐在台阶上等。等他自己站起来，跨上车，歪歪扭扭往前骑——不到五分钟，他就骑到了我之前催了半天都没到的大树下。</p>
+<p>我忽然明白：<strong>有些路，催是催不出来的。他自己想走的时候，脚步比谁都快。</strong></p>
+<p>大人总爱抢时间，可孩子活在时间里面。</p>
+<h2 id="第二件开心不需要理由">第二件：开心不需要理由</h2>
+<p>有天晚上，他光着脚在客厅里转圈，转着转着笑得停不下来。我问他笑啥，他说：&quot;不晓得，就是安逸。&quot;</p>
+<p>我愣了一下。</p>
+<p>我们多久没这样笑过了？非要有个理由——升职了、中奖了、被夸了——才敢高兴。孩子不用，他的快乐是自带的，随时开机。</p>
+<blockquote>会没理由地笑，是一种能力。我们弄丢了，他还没丢。</blockquote>
+<h2 id="第三件说对不起不丢人">第三件：说&quot;对不起&quot;不丢人</h2>
+<p>有次我冲他发了火，为一件现在完全想不起来的小事。发完我就后悔了。</p>
+<p>过了一会儿，他跑过来，抱着我的腿说：&quot;爸爸，你刚才凶我了。&quot;</p>
+<p>我蹲下来，跟他说：&quot;对不起，是爸爸没控制住。&quot;</p>
+<p>他愣了一下，然后笑了，伸手摸我的脸：&quot;没关系呀。&quot;</p>
+<p>那一刻我心里一软。<strong>一个四岁的孩子，比我更懂怎么把关系修好。</strong></p>
+<h2 id="结尾">结尾</h2>
+<p>养娃这事，说到底不是我教他，是我们俩一块儿重新长一遍。</p>
+<p>他教我的这三样——慢、笑、认错——哪一样不是我这些年丢掉的？</p>
+<p>莫看人小，道理比大人通透。</p></article>
+      <div class="post-nav" style="display:flex;justify-content:space-between;gap:16px;margin-top:48px;padding-top:24px;border-top:1px solid var(--line)">
+      <a href="/uncle-young/posts/2026-12-11-写在开站的第一天.html">← 上一篇：写在开站的第一天</a>
+      <a href="/uncle-young/posts/2026-12-05-用-AI-把重复活儿变轻省的几个笨办法.html" style="text-align:right">下一篇：用 AI 把重复活儿变轻省的几个笨办法 →</a>
+    </div>
+      <div class="comments-box">
+      <h3 class="comments-title"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11a8 8 0 0 1-8 8H7l-4 2v-5a8 8 0 0 1 8-8h2a8 8 0 0 1 8 3Z"/></svg>留言</h3>
+      <div class="comment-pending">评论区待接入（仓库建好后填好 repo-id 与 category-id 即自动生效）。有话想说也可以直接发邮件给我。</div>
+    </div></div>
+    </main>
+  </div>
+  <button class="backtop" id="backtop" type="button" aria-label="回到顶部"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+  
+  <script src="/uncle-young/assets/js/app.js"></script>
+  
+</body>
+</html>
